@@ -12,3 +12,12 @@ WORLD_HEIGHT = 30  # in tiles
 
 NUM_AGENTS = 2
 RESOURCE_TYPES = ['wood', 'stone', 'food', 'water']
+DANGER_TYPES = ['pit', 'predator']
+BUILDABLE_BLOCKS = ['wood', 'stone', 'farm']
+
+# Agent needs
+MAX_FOOD = 100
+MAX_WATER = 100
+MAX_ENERGY = 100
+
+LEARNING_FILE = "agent_brain.pkl"
